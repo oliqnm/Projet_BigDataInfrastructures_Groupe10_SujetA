@@ -1,0 +1,6 @@
+.DS_Store
+.env
+__pycache__/
+*.pyc
+donnees/commandes_historique_depuis_hdfs.csv
+mon_projet/brique4_streaming/checkpoint*/
